@@ -1,0 +1,13 @@
+.img{
+    width:5px;
+    height:9px;
+}
+#hero{
+    background-image: url(https://images.pexels.com/photos/33846425/pexels-photo-33846425.png")
+}
+body header{
+    text-align:center;
+   font-style:italic;
+text-shadow:2px 2px 2px  red;
+    box-shadow:3px 3px 3px;
+}
